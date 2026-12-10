@@ -1,0 +1,12 @@
+{
+  "timeout_s": 2,
+  "incercari": 3,
+  "pauza_initiala_s": 0.5,
+  "prag_circuit": 2,
+  "pauza_circuit_s": 30,
+  "cache_max_s": 300,
+  "max_esecuri_pe_intrebare": 2,
+  "buget_timp_s": 20,
+  "intarziere_lent_s": 10,
+  "esecuri_intermitent": 2
+}
