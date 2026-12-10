@@ -1,0 +1,3 @@
+Cum folosesc radiatorul? ['documente_cauta']
+Cine poate intra în laborator sâmbătă? ['documente_cauta']
+Pot porni aerul condiționat acum? ['documente_cauta', 'cladire_get_building_state', 'meteo_get_outdoor_conditions']

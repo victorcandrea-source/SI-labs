@@ -1,0 +1,43 @@
+Traceback (most recent call last):
+  File "D:\faculta/lab SI/.venv/Lib/site-packages\fastmcp\client\__init__.py", line 4, in <module>
+    from .auth import (
+  File "D:\faculta/lab SI/.venv/Lib/site-packages\fastmcp\client\auth\__init__.py", line 2, in <module>
+    from .client_credentials import (
+  File "D:\faculta/lab SI/.venv/Lib/site-packages\fastmcp\client\auth\client_credentials.py", line 27, in <module>
+    from mcp.client.auth.extensions.client_credentials import (
+  File "D:\faculta/lab SI/.venv/Lib/site-packages\mcp\__init__.py", line 64, in <module>
+    from .client._input_required import InputRequiredRoundsExceededError
+  File "D:\faculta/lab SI/.venv/Lib/site-packages\mcp\client\__init__.py", line 13, in <module>
+    from mcp.client.client import Client
+  File "D:\faculta/lab SI/.venv/Lib/site-packages\mcp\client\client.py", line 48, in <module>
+    from mcp.client._memory import InMemoryTransport
+  File "D:\faculta/lab SI/.venv/Lib/site-packages\mcp\client\_memory.py", line 13, in <module>
+    from mcp.server import Server
+  File "D:\faculta/lab SI/.venv/Lib/site-packages\mcp\server\__init__.py", line 4, in <module>
+    from .mcpserver import MCPServer
+  File "D:\faculta/lab SI/.venv/Lib/site-packages\mcp\server\mcpserver\__init__.py", line 28, in <module>
+    from .server import MCPServer, require_client_extension
+  File "D:\faculta/lab SI/.venv/Lib/site-packages\mcp\server\mcpserver\server.py", line 94, in <module>
+    from mcp.server.stdio import stdio_server
+  File "D:\faculta/lab SI/.venv/Lib/site-packages\mcp\server\stdio.py", line 27, in <module>
+    from mcp.os.win32.utilities import rebind_std_handle_to_fd
+  File "D:\faculta/lab SI/.venv/Lib/site-packages\mcp\os\win32\utilities.py", line 22, in <module>
+    import pywintypes
+ModuleNotFoundError: No module named 'pywintypes'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\faculta/lab SI/.venv/Lib/site-packages\fastmcp\__init__.py", line 53, in __getattr__
+    from fastmcp.client import Client
+  File "D:\faculta/lab SI/.venv/Lib/site-packages\fastmcp\client\__init__.py", line 24, in <module>
+    raise ImportError(_install_hints.CLIENT_SUPPORT) from exc
+ImportError: FastMCP client support is not installed. Install `fastmcp` or `fastmcp-slim[client]`.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+  File "D:\faculta/lab SI/.venv/Lib/site-packages\fastmcp\__init__.py", line 55, in __getattr__
+    raise ImportError(_install_hints.CLIENT_SUPPORT) from exc
+ImportError: FastMCP client support is not installed. Install `fastmcp` or `fastmcp-slim[client]`.

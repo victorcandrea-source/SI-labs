@@ -1,0 +1,22 @@
+Vectori 256
+Cât consumă radiatorul?
+fara prag [{'id': 'manual_radiator.md#3', 'sursa': 'manual_radiator.md', 'titlu': 'Manualul radiatorului electric / Restricții', 'text': 'Radiatorul nu se folosește în același timp cu aerul condiționat: încălzirea și răcirea simultană produc un consum inutil. Sistemul clădirii refuză automat această combinație.', 'scor': 0.493}]
+bm25 [('manual_radiator.md#1', 3.653), ('manual_aer_conditionat.md#3', 1.805), ('manual_radiator.md#2', 1.661)]
+embeddings []
+hibrid [('manual_radiator.md#1', 0.016393), ('manual_aer_conditionat.md#3', 0.016129), ('manual_radiator.md#2', 0.015873)]
+Ce fac dacă sună alarma?
+fara prag [{'id': 'procedura_alarma.md#1', 'sursa': 'procedura_alarma.md', 'titlu': 'Procedura pentru sistemul de alarmă / Armarea alarmei', 'text': 'Alarma se armează la plecarea ultimei persoane din clădire. Înainte de armare verificați că toate ferestrele sunt închise și că în clădire nu a rămas nimeni. Sistemul refuză armarea dacă senzorii detectează persoane în camere.', 'scor': 0.435}]
+bm25 [('procedura_alarma.md#3', 3.894), ('procedura_alarma.md#1', 3.587), ('procedura_alarma.md#2', 2.844)]
+embeddings []
+hibrid [('procedura_alarma.md#3', 0.016393), ('procedura_alarma.md#1', 0.016129), ('procedura_alarma.md#2', 0.015873)]
+Mi-e frig în birou, ce pot face?
+fara prag [{'id': 'manual_radiator.md#2', 'sursa': 'manual_radiator.md', 'titlu': 'Manualul radiatorului electric / Utilizare', 'text': 'Porniți radiatorul doar cu ferestrele închise. Nu acoperiți radiatorul cu haine sau hârtii și păstrați o distanță de cel puțin 50 cm față de mobilier. Temperatura recomandată în birouri este de 21-22 °C. Fiecare grad în plus crește consumul cu aproximativ 6%.', 'scor': 0.373}]
+bm25 [('economie_energie.md#1', 2.713)]
+embeddings []
+hibrid [('economie_energie.md#1', 0.016393)]
+Cât costă un abonament la sală?
+fara prag [{'id': 'manual_aer_conditionat.md#2', 'sursa': 'manual_aer_conditionat.md', 'titlu': 'Manualul aerului condiționat / Când se folosește', 'text': 'Porniți aerul condiționat doar dacă temperatura exterioară depășește 26 °C sau dacă în cameră sunt peste 27 °C. Sub 16 °C afară, răcirea nu are sens și aparatul se poate defecta. Nu se folosește cu ferestrele deschise și nici împreună cu ventilația la treapta maximă: aerul exterior scade eficiența climatizării.', 'scor': 0.37}]
+bm25 []
+embeddings []
+hibrid []
+100/30 48 [{'id': 'procedura_alarma.md#6', 'sursa': 'procedura_alarma.md', 'titlu': 'Procedura pentru sistemul de alarmă / Dacă alarma se declanșează', 'text': 'clădirii și administratorul. 3. Așteptați confirmarea pazei înainte de dezarmare.', 'scor': 4.195}]
